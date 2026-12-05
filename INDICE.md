@@ -4,11 +4,16 @@
 
 [← Índice central](https://github.com/Kelisei/facultad#plan-2021) · [README del repo](README.md)
 
-## Contenido del repo
+## Teoría
 
-- `Practica_1/`, `Practica_2/`
-- `Teorias/`
-- `ResumenArchivos.ipynb`, `Resumidon.pdf`
+- [Teorías](Teorias/)
+- [Resumen de archivos (notebook)](ResumenArchivos.ipynb)
+- [Resumidon (PDF)](Resumidon.pdf)
+
+## Prácticas
+
+- [Práctica 1](Practica_1/)
+- [Práctica 2](Practica_2/)
 
 ## Correlativas
 
